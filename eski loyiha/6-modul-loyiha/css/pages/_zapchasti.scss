@@ -1,0 +1,408 @@
+/* From Uiverse.io by owehbeh */
+/* Base styles */
+.checkbox-wrapper {
+  --checkbox-size: 24px;
+  --checkbox-color: #f5762d;
+  --border-default: #e0e0e0;
+  --border-hover: #b0b0b0;
+  --x-color-default: #b0b0b0;
+  --x-color-checked: #af0d1a;
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  cursor: pointer;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+}
+
+/* Hide default checkbox */
+.checkbox-input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Custom checkbox style */
+.checkbox-tile {
+  position: relative;
+  width: var(--checkbox-size);
+  height: var(--checkbox-size);
+  background: #ffffff;
+  border: 2px solid var(--border-default);
+  border-radius: 4px;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hover state */
+.checkbox-wrapper:hover .checkbox-tile {
+  border-color: var(--border-hover);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Focus state - modify this section */
+.checkbox-input:focus-visible ~ .checkbox-tile {
+  outline: 2px solid var(--checkbox-color);
+  outline-offset: 2px;
+}
+
+/* Remove default focus styles */
+.checkbox-input:focus:not(:focus-visible) ~ .checkbox-tile {
+  outline: none;
+}
+
+/* Checked state */
+.checkbox-input:checked ~ .checkbox-tile {
+  background: var(--checkbox-color);
+  border-color: var(--checkbox-color);
+  transition: all 0.2s ease-out;
+}
+
+
+/* Rotation animation when checked */
+.checkbox-input:checked ~ .checkbox-tile .checkmark {
+  animation: rotate-container 0.8s ease-out forwards;
+}
+
+/* Change X color to white when checked */
+.checkbox-input:checked ~ .checkbox-tile .checkmark::before,
+.checkbox-input:checked ~ .checkbox-tile .checkmark::after {
+  background: var(--x-color-checked);
+}
+
+/* Animation keyframes */
+@keyframes rotate-container {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  70% {
+    transform: translate(-50%, -50%) rotate(720deg);
+  }
+  85% {
+    transform: translate(-50%, -50%) rotate(720deg) scale(1.2);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(720deg) scale(1);
+  }
+}
+
+/* Disabled state */
+.checkbox-input:disabled ~ .checkbox-tile {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Animation keyframes */
+@keyframes rotate-container {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  70% {
+    transform: translate(-50%, -50%) rotate(720deg);
+  }
+  85% {
+    transform: translate(-50%, -50%) rotate(720deg) scale(1.2);
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(720deg) scale(1);
+  }
+}
+
+@keyframes draw-lines {
+  0% {
+    height: 0;
+    opacity: 1;
+  }
+  100% {
+    height: 16px;
+    opacity: 1;
+  }
+}
+
+/* Active/Click animation */
+.checkbox-wrapper:active .checkbox-tile {
+  transform: scale(0.95);
+}
+
+/* Label text styles */
+.label-text {
+  color: var(--border-hover);
+  font-size: 16px;
+  transition: color 0.2s ease-out;
+  user-select: none;
+}
+
+/* Show unchecked text by default */
+.label-text::before {
+  content: attr(data-unchecked);
+}
+
+/* Show checked text when checkbox is checked */
+.checkbox-input:checked ~ .label-text::before {
+  content: attr(data-checked);
+}
+
+/* Label color change when checked */
+.checkbox-input:checked ~ .label-text {
+  color: var(--checkbox-color);
+}
+.marpadd {
+  height: 400px;
+ box-shadow: 0px 0px 4px rgb(144, 141, 141);
+  border-radius: 10px;
+ 
+margin-left: 40px;
+  opacity: 1;
+  gap: 24px;
+  padding-top: 32px;
+  padding-right: 24px;
+  padding-bottom: 40px;
+  padding-left: 0px;
+}
+.nepara{
+  font-size: 35px;
+  font-weight: bold;
+}
+@media (max-width:985px) {
+  .sudya{
+    display: flex;
+    flex-direction: column;
+  }
+  .abu{
+    display: none;
+  }
+  .adu{
+    height: 200px;
+  }
+  .yupat{
+    flex-wrap: wrap;
+  }
+  .gapda{
+   flex-wrap: wrap;
+  }
+  .yt{
+    flex-wrap: wrap;
+  }
+  .rt{
+    margin-right: 250px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .hoz{
+display: flex;
+flex-direction: column;
+max-width: 400px;
+  }
+  .yt{
+    max-width: 500px;
+  }
+  .kami{
+    display: none;
+  }
+  .fon{
+    display: none;
+  }
+  .btn-8{
+    margin-top: 20px;
+    margin-right: 70px;
+  }
+ .colio{
+  margin-left: 60px;
+ }
+ .merw{
+  padding-right: 80px;
+  max-width: 100px;
+ }
+ .triu{
+  padding-right: 60px;
+ }
+ .das{
+ display: none;
+ }
+ .triu{
+  display: none;
+ }
+}
+@media (max-width:415px) {
+ .marpadd{
+  margin-right: 60px;
+  max-width: 250px;
+ }
+ .mart{
+  padding-right: 60px;
+ }
+  .bn-3{
+    display: none;
+  }
+  .bormasa{
+    display: none;
+  }
+  .yt{
+    padding-right: 100px;
+  }
+ .merw{
+  display: none;
+ }
+}
+@media (max-width:1086px) {
+ .book{
+  display: none;
+ }
+ .merw{
+  max-width: 400px;
+ }
+ .upoiuy{
+flex-wrap: wrap;
+ }
+}
+.blick{
+  
+  background-color: #f1e8e8;
+}
+.shadov{
+  max-width: 368px;
+  height: 543px;
+  box-shadow: 0px 0px 7px rgb(69, 68, 68);
+}
+/* From Uiverse.io by faxriddin20 */ 
+.checkbox-wrapper:hover .check {
+  stroke-dashoffset: 0;
+}
+
+.checkbox-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+}
+
+.checkbox-wrapper .background {
+  fill: lime;
+  transition: ease all 0.6s;
+  -webkit-transition: ease all 0.6s;
+}
+
+.checkbox-wrapper .stroke {
+  fill: none;
+  stroke: lime;
+  stroke-miterlimit: 10;
+  stroke-width: 2px;
+  stroke-dashoffset: 100;
+  stroke-dasharray: 100;
+  transition: ease all 0.6s;
+  -webkit-transition: ease all 0.6s;
+}
+
+.checkbox-wrapper .check {
+  fill: none;
+  stroke: white;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2px;
+  stroke-dashoffset: 22;
+  stroke-dasharray: 22;
+  transition: ease all 0.6s;
+  -webkit-transition: ease all 0.6s;
+}
+
+.checkbox-wrapper input[type="checkbox"] {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  margin: 0;
+  opacity: 0;
+  -appearance: none;
+  -webkit-appearance: none;
+}
+
+.checkbox-wrapper input[type="checkbox"]:hover {
+  cursor: pointer;
+}
+
+.checkbox-wrapper input[type="checkbox"]:checked + svg .background {
+  fill: black;
+}
+
+.checkbox-wrapper input[type="checkbox"]:checked + svg .stroke {
+  stroke-dashoffset: 0;
+}
+
+.checkbox-wrapper input[type="checkbox"]:checked + svg .check {
+  stroke-dashoffset: 0;
+}
+@media (max-width:650px) {
+  .taji{
+ display: none;
+  }
+  .qala{
+    max-width: 300px;
+  }
+  .bibe{
+    max-width: 200px;
+  }
+  .trimi{
+    display: none;
+  }
+  .shoh{
+max-width: 250px;
+  }
+  .bibf{
+    display: none;
+  }
+  .carti{
+    max-width: 250px;
+  }
+ 
+}
+@media (max-width:400px) {
+ .qopi{
+display: none;
+ }
+ .card-6{
+  max-width: 270px;
+ }
+ .wiuth{
+  max-width: 300;
+  margin-right: 100px;
+ }
+ .qala{
+  max-width: 230px;
+ }
+}
+  .checkmark{
+    margin-top: -60px;
+  }
+  @media (max-width:810px) {
+    .lincc{
+      display: none;
+    }
+    .dg{
+      margin-right: 200px;
+    }
+    .pirtql{
+      display: none;
+    }
+    .tora{
+     margin-top: 40px;
+    }
+    .aloto{
+      display: none;
+    }
+    .lanks{
+      display: flex;
+      flex-direction: column;
+    }
+ }
+ .taatlei{
+  box-shadow: 0px 0px 5px rgb(80, 75, 75);
+ }
+ .lkjh{
+  
+  font-family: sans-serif;
+ }

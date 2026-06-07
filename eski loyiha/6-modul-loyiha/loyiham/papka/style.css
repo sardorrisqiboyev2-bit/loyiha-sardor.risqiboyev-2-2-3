@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.rasm {
+  width: 50px;
+  display: flex;
+  background-color: transparent;
+}
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+.displey {
+  position: relative;
+  top: 25px;
+  display: flex;
+  margin-top: 0px;
+}
+.title {
+  margin-top: 3px;
+  font-family: "Tauri";
+  position: relative;
+  right: -5px;
+}
+.imgg {
+  width: 30px;
+}
+.btnn {
+  position: relative;
+  top: -10px;
+
+  display: flex;
+  justify-content: center;
+}
+.rasmm {
+  position: relative;
+  top: 0px;
+  right: -40px;
+  width: 40px;
+}
+.bacraund {
+  height: 700px;
+  width: 350px;
+  background-color: rgb(32, 32, 32);
+}
+.btn {
+  position: relative;
+  right: -40px;
+  border: 1px solid #897e7e;
+  padding: 4px 334px 0px 7px;
+  border-radius: 30px;
+}
+.btn-1 {
+  border: 1px solid #897e7e;
+  position: relative;
+  right: -px;
+  background-color: rgb(190, 185, 185);
+  padding: 4px 7px 0px 7px;
+  border-radius: 0px 30px 30px 0px;
+}
+.ras {
+  position: relative;
+  right: 0px;
+}
+.yon {
+  position: relative;
+
+  right: -200px;
+  display: flex;
+}
+.btn-2 {
+  background-color: rgb(245, 248, 251);
+  display: flex;
+  position: relative;
+  right: -40px;
+  border-radius: 15px;
+  border: 1px solid #897e7e;
+  padding: 5px 44px 5px 5px;
+}
+.sal {
+  position: relative;
+  right: -130px;
+}
+.h44 {
+  position: relative;
+  top: 3px;
+  right: -5px;
+  font-family: "Tauri";
+  font-size: 17px;
+  font-weight: 400;
+}
+.value {
+  width: 40px;
+  height: 40px;
+}
+.valui {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  position: relative;
+  right: -20px;
+}
+.title-img {
+  background-color: transparent;
+  position: relative;
+  right: -44px;
+  width: 33px;
+}
+.parag {
+  font-family: "Tauri";
+  font-size: 21px;
+  font-weight: 500;
+  color: #fff;
+  position: relative;
+  right: -80px;
+ top: -30px;
+  width: 25px;
+}
+.sinf {
+  width: 25px;
+ 
+}
+.dis{
+    display: flex;
+}
+.paragra{
+    color: #fff;;
+}
+.title-imgh{
+  display: flex;
+    border-radius: 50%; 
+  position: relative;
+  right: -44px;
+  width: 33px;
+}
